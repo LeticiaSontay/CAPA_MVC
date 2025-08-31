@@ -1,0 +1,16 @@
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\ProyectoEjecucion.exe.config
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\ProyectoEjecucion.exe
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\ProyectoEjecucion.pdb
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\CapaVista.dll
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\CapaVista.pdb
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\obj\Debug\ProyectoEjecucion.csproj.AssemblyReference.cache
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\obj\Debug\ProyectoEjecucion.Properties.Resources.resources
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\obj\Debug\ProyectoEjecucion.csproj.GenerateResource.cache
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\obj\Debug\ProyectoEjecucion.csproj.CoreCompileInputs.cache
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\obj\Debug\ProyectoEjecucion.csproj.CopyComplete
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\obj\Debug\ProyectoEjecucion.exe
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\obj\Debug\ProyectoEjecucion.pdb
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\CapaControlador.dll
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\CapaModelo.dll
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\CapaControlador.pdb
+C:\Users\Leticia\source\repos\ProyectoEjecucion\ProyectoEjecucion\bin\Debug\CapaModelo.pdb
